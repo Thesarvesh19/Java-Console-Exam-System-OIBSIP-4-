@@ -5,6 +5,7 @@ Overview
 This project is a demonstration of core Java programming concepts and Object-Oriented Programming (OOP) principles. It is designed to be a standalone command-line application that manages the entire examination process, from user authentication to final score calculation. The system ensures that a user is authenticated before they can access features like updating their profile or starting the exam.
 
 Key Features
+
 🔐 Secure User Authentication: A robust login system that requires a correct username and password for a user to access the exam functionalities.
 
 👤 Profile & Password Management: Once logged in, users have the ability to update their profile information, including their name and password.
